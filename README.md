@@ -20,6 +20,7 @@ AI-powered smart security camera built on a Jetson Orin Nano.
 - Servo-controlled hardware mount and live dashboard  
 - Cloud logging and alerts using Supabase
 __Built at SharkByte Hackathon 2026 (Miami, FL)_
+
 🏆 **Winner:** Best Use of ARM & 2nd Best Overall
 
 [CanItWork](https://github.com/AlexWS12/CanItWork) Describe any system in plain English and watch it run as an interactive 3D simulation.
@@ -30,6 +31,7 @@ __Built at SharkByte Hackathon 2026 (Miami, FL)_
 * Built with Gemini, Swarms, Postgres (Tiger Data), Auth0, Solana, and Vultr
 * [Watch the demo](https://youtu.be/V2Z0jw9NqDA)
 _Built at SharkByte Hackathon 2026 (Miami, FL)_
+
 🏆 **Winner:** Best Use of Vultr & 2nd Best Use of Prune API
 
 ---
