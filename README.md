@@ -12,7 +12,7 @@ I’m a Computer Science student at Florida International University with a stro
 
 ---
 
-### 🚀 Featured ProjectS
+### 🚀 Featured Projects
 
 **[EVE – Enhanced Vision Entity](https://github.com/AlexWS12/sharkbytes2025)** 
 AI-powered smart security camera built on a Jetson Orin Nano.  
