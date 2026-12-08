@@ -12,14 +12,25 @@ I’m a Computer Science student at Florida International University with a stro
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured ProjectS
 
 **[EVE – Enhanced Vision Entity](https://github.com/AlexWS12/sharkbytes2025)** 
 AI-powered smart security camera built on a Jetson Orin Nano.  
 - Real-time object detection and tracking  
 - Servo-controlled hardware mount and live dashboard  
-- Cloud logging and alerts using Supabase  
-🏆 **Winner:** Best Use of ARM & 2nd Best Overall at SharkByte Hackathon 2025 (Miami, FL)  
+- Cloud logging and alerts using Supabase
+__Built at SharkByte Hackathon 2026 (Miami, FL)_
+🏆 **Winner:** Best Use of ARM & 2nd Best Overall
+
+[CanItWork](https://github.com/AlexWS12/CanItWork) Describe any system in plain English and watch it run as an interactive 3D simulation.
+
+* Team of AI agents that designs, tests in a simulator, attacks, and fixes each system
+* Simulators for 13 domains, including electronics, software, databases, power grids, warehouses, and drone fleets
+* Compares fixes by what they actually do and what they add to the monthly cost
+* Built with Gemini, Swarms, Postgres (Tiger Data), Auth0, Solana, and Vultr
+* [Watch the demo](https://youtu.be/V2Z0jw9NqDA)
+_Built at SharkByte Hackathon 2026 (Miami, FL)_
+🏆 **Winner:** Best Use of Vultr & 2nd Best Use of Prune API
 
 ---
 
